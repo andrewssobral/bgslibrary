@@ -415,3 +415,5 @@ Some algorithms of the BGSLibrary were used successfully in the following papers
 <img src="https://raw.githubusercontent.com/andrewssobral/bgslibrary/master/docs/images/bgslibrary_youtube.png" width="600" border="0" />
 </a>
 </p>
+
+<!-- osai-verify: ac6946ce74dd5fa1d780 -->
